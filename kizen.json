@@ -7,6 +7,8 @@
   "external_link": "",
   "description": "Connect to an external Snowflake database to power Agentic Workflows with real-time data lookups.",
   "categories": ["databases_data_platforms"],
+  "is_beta": false,
+  "support_type": "community",
   "agentic_description": "Connect to an external Snowflake database to power Agentic Workflows with real-time data lookups.",
   "entry": "src/",
   "engine": "1.0.0",
